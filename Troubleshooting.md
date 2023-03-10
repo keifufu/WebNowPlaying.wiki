@@ -4,11 +4,8 @@ Some adblockers block requests to localhost, which prevents the extension to con
 To fix this, add the following to your adblock's filter list: 
 
 ```
-@@||localhost^8974
-@@||localhost^8698
+@@||localhost
 ```
-
-These are the ports for built-in adapters. If you add a custom adapter, you will have to add a new line with the port you chose.
 
 Here's where to find your filter list:
  - Brave - brave://settings/shields/filters
